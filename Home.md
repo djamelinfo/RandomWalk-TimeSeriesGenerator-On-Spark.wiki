@@ -7,6 +7,10 @@ This is a generator, where a random number is drawn from a Gaussian distribution
 ------------
 The generator works with [Apache Spark](http://spark.apache.org/). In order to run the generator you must download and install [Apache Spark 1.6.2](http://spark.apache.org/news/spark-1-6-2-released.html)
 
+ Building
+------------
+The code is written in Java and Scala. We use maven to build it, Use the given [pom.xml]https://github.com/djamelinfo/RandomWalk-TimeSeriesGenerator-On-Spark/blob/master/pom.xml) file to build an executable jar containing all the dependencies.
+
  Usage
 ------------
 	 $SPARK_HOME/bin/spark-submit --class fr.inria.zenith.randomWalk.RandomWalk  --master $MASTER RandomWalkSpark-1.jar  <Output> <TimeSeriesNbr> <TimeSeriesSize>
