@@ -9,7 +9,7 @@ The generator works with [Apache Spark](http://spark.apache.org/). In order to r
 
  Building
 ------------
-The code is written in Java and Scala. We use maven to build it, Use the given [pom.xml]https://github.com/djamelinfo/RandomWalk-TimeSeriesGenerator-On-Spark/blob/master/pom.xml) file to build an executable jar containing all the dependencies.
+The code is written in Java and Scala. We use maven to build it, Use the given [pom.xml](https://github.com/djamelinfo/RandomWalk-TimeSeriesGenerator-On-Spark/blob/master/pom.xml) file to build an executable jar containing all the dependencies.
 
  Usage
 ------------
